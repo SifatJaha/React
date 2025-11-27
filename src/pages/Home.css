@@ -1,0 +1,155 @@
+/* Full Page Background Matching Service Page */
+.home {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  background: #f3f4f6; /* Light gray like service page */
+}
+
+/* Global Container (same as service page) */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* LOGIN / SIGNUP TOP RIGHT BUTTON */
+.top-right {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 25px;
+}
+
+/* Same button style for all (Login, Create, Upload) */
+.primary-btn {
+  background: #4f46e5;        /* Purple color */
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #4338ca;
+}
+
+/* Ensures all action buttons have same width */
+.full-btn {
+  width: 50%;
+  margin-top: 18px;
+}
+
+/* Center Image Section */
+.home-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Main Heading */
+.home-title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+/* Description Paragraph */
+.home-desc {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 25px;
+  font-size: 17px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Button Section (stacked vertically) */
+.button-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 28px;
+  }
+
+  .primary-btn {
+    width: 50%;
+  }
+}
+/* Heading Above Cards */
+.start-heading {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 40px;
+  margin-bottom: 25px;
+  color: #4f46e5; /* Same purple as buttons */
+}
+
+/* Cards Container */
+.start-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+/* Individual Cards */
+.start-card {
+  width: 32%;
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+/* Card Hover Effect */
+.start-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* Card Titles */
+.start-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+/* Card Text */
+.start-card p {
+  font-size: 15px;
+  color: #4b5563;
+  line-height: 1.5;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .start-cards {
+    flex-direction: column;
+  }
+
+  .start-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,111 @@
+/* Full Page Background (same as Home + Services) */
+.about {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  background: #f3f4f6; /* light gray matching Home & Service */
+  color: #1f2937;
+}
+
+/* Global Container (same as Home + Services) */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- ABOUT US SECTION ---------- */
+.about-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-section h1 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #4f46e5;        /* Purple heading */
+}
+
+.about-section p {
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #4b5563;
+}
+
+/* ---------- MISSION / VISION / VALUES ---------- */
+.mvv-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.mvv-card {
+  flex: 1;
+  min-width: 300px;
+  padding: 25px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.mvv-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #4f46e5;    /* Purple subtitle */
+}
+
+.mvv-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+/* ---------- WHY CHOOSE US SECTION ---------- */
+.why-section {
+  text-align: center;
+}
+
+.why-section h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #4f46e5;
+}
+
+.why-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 800px;
+  text-align: left;
+}
+
+.why-list li {
+  font-size: 18px;
+  background: white;
+  padding: 14px 20px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+  color: #374151;
+}
+
+/* ---------- Responsive Fix for Mobile ---------- */
+@media (max-width: 768px) {
+  .about-section h1 {
+    font-size: 28px;
+  }
+
+  .mvv-section {
+    flex-direction: column;
+  }
+
+  .mvv-card {
+    margin-bottom: 15px;
+  }
+}
